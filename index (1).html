@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#eee9df" />
+  <meta name="description" content="یک گوشه‌ی امن برای شنیدن صادقانه‌ترین نظرها؛ بی‌نام، محترمانه و سازنده." />
+  <title>حاشیه‌نویس | حرفی که شاید باید بشنوم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Lalezar&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --paper:#eee9df; --paper2:#e5ded1; --ink:#24231f; --muted:#777166;
+      --red:#a33b2d; --line:rgba(36,35,31,.22); --blue:#536b70;
+      --shadow:0 22px 60px rgba(40,34,25,.13);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'Vazirmatn',sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.17;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+    button,input,textarea{font:inherit}
+    button{cursor:pointer}
+    .page{width:min(1120px,calc(100% - 34px));margin:auto;position:relative}
+    .masthead{padding:18px 0 12px;border-bottom:1px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{font-family:'Lalezar',sans-serif;font-size:25px;letter-spacing:-.4px}
+    .issue{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.6px;color:var(--muted);direction:ltr}
+    .top-note{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:5px 10px;border-radius:99px}
+    .hero{padding:38px 0 25px;position:relative}
+    .eyebrow{display:flex;align-items:center;gap:9px;color:var(--red);font-size:12px;font-weight:700;letter-spacing:.3px}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--red)}
+    h1{font-size:clamp(36px,7vw,74px);line-height:1.23;letter-spacing:-2px;margin:17px 0 12px;font-weight:900;max-width:800px}
+    h1 em{font-family:'Amiri',serif;color:var(--red);font-style:normal;font-weight:700}
+    .intro{font-size:14px;line-height:2.1;color:#5d584f;max-width:610px;margin:0}
+    .hero-stamp{position:absolute;left:5%;top:48px;width:104px;height:104px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);transform:rotate(-13deg);font-family:'Amiri',serif;font-size:17px;text-align:center;line-height:1.2}
+    .hero-stamp:after{content:"";position:absolute;inset:7px;border:1px dashed var(--red);border-radius:50%}
+    .ticker{border-block:1px solid var(--ink);padding:8px 0;margin:13px 0 28px;display:flex;gap:18px;align-items:center;overflow:hidden;white-space:nowrap;font-size:11px;color:var(--muted)}
+    .ticker strong{color:var(--red);font-size:12px}
+    .ticker .dot{color:var(--red)}
+    .columns{display:grid;grid-template-columns:1.03fr .97fr;gap:30px;align-items:start}
+    .section-kicker{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
+    .section-kicker b{font-size:13px}.section-kicker span{font:10px 'DM Mono';color:var(--muted);direction:ltr}
+    .quote-card{background:#e4ddd0;border:1px solid var(--line);padding:24px 23px 26px;position:relative;box-shadow:var(--shadow);overflow:hidden}
+    .quote-card:after{content:"“";position:absolute;left:13px;top:-23px;font:150px 'Amiri';color:rgba(163,59,45,.11);pointer-events:none}
+    .quote-label{font-size:11px;color:var(--red);font-weight:800;margin-bottom:12px}
+    .quote-title{font-size:22px;line-height:1.8;font-weight:800;margin:0 0 7px;max-width:440px}
+    .quote-sub{color:var(--muted);font-size:12px;line-height:2;margin:0 0 22px}
+    .field-label{display:block;font-size:12px;font-weight:700;margin-bottom:9px}
+    textarea{width:100%;min-height:145px;resize:vertical;background:rgba(255,255,255,.43);border:1px solid rgba(36,35,31,.28);border-radius:2px;padding:14px;color:var(--ink);outline:none;line-height:2;font-size:13px;transition:.2s}
+    textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(163,59,45,.09)}
+    textarea::placeholder{color:#999184}
+    .form-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:9px 0 17px;color:var(--muted);font-size:10px}
+    .send{width:100%;border:0;background:var(--ink);color:var(--paper);padding:14px 18px;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;gap:12px;transition:.2s}
+    .send:hover{background:var(--red);transform:translateY(-2px)}
+    .send span{font:16px 'DM Mono';direction:ltr}
+    .privacy{font-size:10px;color:var(--muted);line-height:2;margin:13px 0 0}
+    .side{padding-top:2px}
+    .side-feature{border-top:4px solid var(--ink);padding-top:13px;margin-bottom:26px}
+    .side-feature .big-no{font:64px/.9 'Amiri',serif;color:var(--red)}
+    .side-feature h2{font-size:20px;line-height:1.7;margin:5px 0 9px}
+    .side-feature p{font-size:12px;line-height:2;color:var(--muted);margin:0}
+    .mini-list{border-top:1px solid var(--line)}
+    .mini-item{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:start}
+    .mini-item .n{font:16px 'DM Mono';color:var(--red)}
+    .mini-item b{font-size:12px;display:block;margin-bottom:4px}
+    .mini-item small{font-size:10px;color:var(--muted);line-height:1.8}
+    .bottom-note{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:21px 0 30px;margin-top:30px;border-top:1px solid var(--ink);font-size:10px;color:var(--muted)}
+    .bottom-note strong{color:var(--ink)}
+    .floating{position:fixed;z-index:2;pointer-events:none;color:rgba(163,59,45,.27);font-family:'Amiri',serif}
+    .float-a{right:3%;top:42%;font-size:34px;transform:rotate(12deg)}
+    .float-b{left:2%;bottom:16%;font-size:27px;transform:rotate(-14deg)}
+    .success{display:none;margin-top:12px;padding:12px;border:1px solid rgba(83,107,112,.4);background:rgba(83,107,112,.08);font-size:12px;line-height:1.9}
+    .success.show{display:block}
+    /* Admin drawer */
+    .edge-hint{position:fixed;right:0;top:43%;z-index:20;background:var(--ink);color:var(--paper);padding:12px 7px;border-radius:7px 0 0 7px;writing-mode:vertical-rl;font-size:10px;letter-spacing:.6px;opacity:.72;transition:.2s}
+    .edge-hint:hover{opacity:1;padding-left:11px}
+    .scrim{position:fixed;inset:0;background:rgba(22,21,19,.48);z-index:40;opacity:0;visibility:hidden;transition:.25s}
+    .scrim.open{opacity:1;visibility:visible}
+    .drawer{position:fixed;z-index:41;top:0;right:0;height:100dvh;width:min(430px,91vw);background:#e9e2d6;box-shadow:-20px 0 70px rgba(0,0,0,.2);transform:translateX(105%);transition:transform .32s cubic-bezier(.2,.8,.2,1);padding:22px;overflow:auto;border-left:1px solid var(--line)}
+    .drawer.open{transform:translateX(0)}
+    .drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:15px;margin-bottom:22px}
+    .drawer-head strong{font-family:'Lalezar';font-size:22px}
+    .close{background:transparent;border:1px solid var(--line);width:35px;height:35px;border-radius:50%;font-size:19px;color:var(--ink)}
+    .lock-mark{font:48px 'Amiri';color:var(--red);margin-bottom:3px}
+    .admin-title{font-size:22px;font-weight:900;margin:0 0 6px}
+    .admin-desc{font-size:11px;line-height:2;color:var(--muted);margin:0 0 20px}
+    .password-input{width:100%;padding:13px;border:1px solid var(--line);background:rgba(255,255,255,.5);outline:none;direction:ltr;text-align:left;letter-spacing:4px}
+    .password-input:focus{border-color:var(--red)}
+    .login-btn{width:100%;margin-top:10px;padding:13px;background:var(--red);border:0;color:white;font-weight:800}
+    .error{color:var(--red);font-size:11px;min-height:20px;margin-top:8px}
+    .admin-view{display:none}
+    .admin-view.show{display:block}
+    .login-view.hide{display:none}
+    .admin-tools{display:flex;gap:8px;margin:16px 0}
+    .tool-btn{flex:1;background:transparent;border:1px solid var(--line);padding:9px 6px;font-size:10px}
+    .tool-btn.danger{color:var(--red);border-color:rgba(163,59,45,.4)}
+    .message{padding:14px 0;border-bottom:1px solid var(--line)}
+    .message-top{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font:10px 'DM Mono';direction:ltr}
+    .message p{font-size:13px;line-height:2;margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+    .empty{text-align:center;padding:35px 10px;color:var(--muted);font-size:12px;line-height:2;border:1px dashed var(--line)}
+    .fine-print{font-size:10px;color:var(--muted);line-height:1.9;margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
+    @media(max-width:760px){
+      .page{width:min(100% - 28px,560px)}.masthead{padding-top:14px}.top-note{display:none}.hero{padding-top:28px}.hero-stamp{width:76px;height:76px;font-size:13px;left:0;top:31px}h1{font-size:clamp(34px,10vw,54px);max-width:85%;letter-spacing:-1.3px}.intro{font-size:12px;max-width:90%}.columns{grid-template-columns:1fr;gap:27px}.side{display:grid;grid-template-columns:1fr 1fr;gap:16px}.side-feature{margin:0}.mini-list{margin-top:0}.bottom-note{align-items:flex-start;flex-direction:column;gap:7px}.float-a{top:48%;right:1%;font-size:24px}.quote-card{padding:20px 17px}.quote-title{font-size:20px}
+    }
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="floating float-a">حقیقت، گاهی تلخ</div>
+  <div class="floating float-b">✳</div>
+  <main class="page">
+    <header class="masthead">
+      <div class="brand">حاشیه‌نویس<span style="color:var(--red)">.</span></div>
+      <div class="issue">ANONYMOUS NOTES · VOL. 01</div>
+      <div class="top-note">یک گفت‌وگوی بی‌نام و محترمانه</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">پرونده‌ی امروز / خودشناسی</div>
+      <h1>چیزی که شاید<br><em>باید بشنوم.</em></h1>
+      <p class="intro">گاهی آدم از زاویه‌ی خودش، همه‌چیز را نمی‌بیند. اینجا می‌توانی بی‌نام و صادقانه بگویی فکر می‌کنی کدام رفتار یا عادت من نیاز به تغییر دارد.</p>
+      <div class="hero-stamp">بی‌نام<br>اما واقعی</div>
+    </section>
+
+    <div class="ticker" aria-label="پیام سایت">
+      <strong>یادداشت سردبیر</strong><span class="dot">✳</span><span>صادق باش، نه بی‌رحم.</span><span class="dot">✳</span><span>درباره‌ی رفتارها بنویس، نه ارزش آدم‌ها.</span><span class="dot">✳</span><span>هر نظر می‌تواند شروع یک تغییر باشد.</span>
+    </div>
+
+    <div class="columns">
+      <section>
+        <div class="section-kicker"><b>۱ / یادداشت تو</b><span>LEAVE A NOTE</span></div>
+        <div class="quote-card">
+          <div class="quote-label">یک سؤال، بدون تعارف</div>
+          <h2 class="quote-title">به نظرت بدترین ویژگی یا رفتاری که من دارم چیه؟</h2>
+          <p class="quote-sub">چیزی را بنویس که شاید خودم متوجهش نباشم؛ واضح، صادقانه و تا جای ممکن سازنده.</p>
+          <form id="noteForm">
+            <label class="field-label" for="note">یادداشت ناشناس تو</label>
+            <textarea id="note" maxlength="700" required placeholder="مثلاً: گاهی قبل از اینکه حرف کسی تموم بشه، جواب می‌دم..." ></textarea>
+            <div class="form-foot"><span>نام و مشخصاتت پرسیده نمی‌شود.</span><span id="counter">۰ / ۷۰۰</span></div>
+            <button class="send" type="submit">فرستادن یادداشت <span>↙</span></button>
+            <div class="success" id="success" role="status">یادداشتت ثبت شد. ممنون که برای نوشتنش وقت گذاشتی.</div>
+          </form>
+          <p class="privacy">لطفاً توهین، تهدید، اطلاعات خصوصی یا نظر درباره‌ی ظاهر و ویژگی‌های شخصیِ غیرقابل‌تغییر ننویس. هدف این صفحه بازخورد محترمانه است.</p>
+        </div>
+      </section>
+
+      <aside class="side">
+        <div class="side-feature">
+          <div class="section-kicker"><b>۲ / یادداشت حاشیه‌ای</b><span>EDITOR'S NOTE</span></div>
+          <div class="big-no">“</div>
+          <h2>قرار نیست هر حرفی را قبول کنی؛ فقط بد نیست بشنوی.</h2>
+          <p>بازخورد، حکم قطعی درباره‌ی شخصیت تو نیست. چند نگاه متفاوت را کنار هم بگذار و درباره‌شان فکر کن.</p>
+        </div>
+        <div class="mini-list">
+          <div class="mini-item"><div class="n">01</div><div><b>بی‌نام بنویس</b><small>لازم نیست اسمت را وارد کنی.</small></div></div>
+          <div class="mini-item"><div class="n">02</div><div><b>مشخص و روشن باش</b><small>مثال رفتاری از یک جمله‌ی کلی مفیدتر است.</small></div></div>
+          <div class="mini-item"><div class="n">03</div><div><b>محترمانه بمان</b><small>صداقت نیازی به تحقیر ندارد.</small></div></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="bottom-note">
+      <span><strong>حاشیه‌نویس</strong> — چند خط برای دیدن خودم از نگاه دیگران.</span>
+      <span>MADE FOR HONEST REFLECTION · ۲۰۲۶</span>
+    </footer>
+  </main>
+
+  <button class="edge-hint" id="edgeHint" aria-label="باز کردن پنل خصوصی">پنل خصوصی ←</button>
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="پنل خصوصی" aria-hidden="true">
+    <div class="drawer-head"><strong>دفتر سردبیر</strong><button class="close" id="closeDrawer" aria-label="بستن">×</button></div>
+    <div class="login-view" id="loginView">
+      <div class="lock-mark">⌑</div>
+      <h2 class="admin-title">یادداشت‌های دریافتی</h2>
+      <p class="admin-desc">این بخش فقط برای صاحب صفحه است. رمز عبور را وارد کن تا یادداشت‌ها را ببینی.</p>
+      <label class="field-label" for="adminPassword">رمز ورود</label>
+      <input class="password-input" id="adminPassword" type="password" inputmode="numeric" autocomplete="current-password" placeholder="••••••" />
+      <button class="login-btn" id="loginBtn">ورود به دفتر</button>
+      <div class="error" id="loginError" role="alert"></div>
+      <p class="fine-print">برای باز کردن این پنل، از لبه‌ی راست صفحه به سمت چپ بکش.</p>
+    </div>
+    <div class="admin-view" id="adminView">
+      <div class="section-kicker"><b>صندوق یادداشت‌ها</b><span id="messageCount">0 NOTES</span></div>
+      <div class="admin-tools">
+        <button class="tool-btn" id="exportBtn">خروجی گرفتن</button>
+        <button class="tool-btn danger" id="clearBtn">پاک کردن همه</button>
+        <button class="tool-btn" id="logoutBtn">خروج</button>
+      </div>
+      <div id="messages"></div>
+      <p class="fine-print">یادداشت‌ها در حافظه‌ی همین مرورگر ذخیره می‌شوند. در نسخه‌ی فعلی، کاربران دیگر روی دستگاه‌های دیگر نمی‌توانند پیام‌هایشان را به این صندوق بفرستند.</p>
+    </div>
+  </aside>
+
+  <script>
+    /*
+      نسخه‌ی نمایشی تک‌فایلی برای GitHub Pages.
+      رمز پیش‌فرض پنل: 4826  (حتماً در کد عوضش کن.)
+      نکته: localStorage فقط روی همین مرورگر/دستگاه مشترک است و امنیت واقعی ایجاد نمی‌کند.
+      برای جمع‌آوری پیام از بازدیدکنندگان واقعی، باید فرم به بک‌اند مثل Supabase یا Firebase وصل شود.
+    */
+    const ADMIN_PASSWORD = '4826';
+    const STORAGE_KEY = 'hashiye_neves_messages_v1';
+
+    const $ = (id) => document.getElementById(id);
+    const form = $('noteForm');
+    const textarea = $('note');
+    const counter = $('counter');
+    const success = $('success');
+    const drawer = $('drawer');
+    const scrim = $('scrim');
+    const loginView = $('loginView');
+    const adminView = $('adminView');
+    const passwordInput = $('adminPassword');
+    const loginError = $('loginError');
+
+    const toPersianDigits = (value) => String(value).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
+    const readMessages = () => {
+      try {
+        const data = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        return Array.isArray(data) ? data : [];
+      } catch (_) { return []; }
+    };
+    const saveMessages = (items) => localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+
+    textarea.addEventListener('input', () => {
+      counter.textContent = `${toPersianDigits(textarea.value.length)} / ۷۰۰`;
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const message = textarea.value.trim();
+      if (!message) return;
+      if (message.length < 4) {
+        textarea.focus();
+        return;
+      }
+      const items = readMessages();
+      items.unshift({ text: message, date: new Date().toISOString() });
+      saveMessages(items);
+      textarea.value = '';
+      counter.textContent = '۰ / ۷۰۰';
+      success.classList.add('show');
+      setTimeout(() => success.classList.remove('show'), 5000);
+    });
+
+    function openDrawer() {
+      drawer.classList.add('open');
+      scrim.classList.add('open');
+      drawer.setAttribute('aria-hidden', 'false');
+      setTimeout(() => {
+        if (!adminView.classList.contains('show')) passwordInput.focus();
+      }, 250);
+    }
+    function closeDrawer() {
+      drawer.classList.remove('open');
+      scrim.classList.remove('open');
+      drawer.setAttribute('aria-hidden', 'true');
+    }
+    $('edgeHint').addEventListener('click', openDrawer);
+    $('closeDrawer').addEventListener('click', closeDrawer);
+    scrim.addEventListener('click', closeDrawer);
+
+    $('loginBtn').addEventListener('click', login);
+    passwordInput.addEventListener('keydown', (event) => { if (event.key === 'Enter') login(); });
+    function login() {
+      if (passwordInput.value === ADMIN_PASSWORD) {
+        loginError.textContent = '';
+        loginView.classList.add('hide');
+        adminView.classList.add('show');
+        passwordInput.value = '';
+        renderMessages();
+      } else {
+        loginError.textContent = 'رمز واردشده درست نیست.';
+        passwordInput.select();
+      }
+    }
+    function logout() {
+      adminView.classList.remove('show');
+      loginView.classList.remove('hide');
+      loginError.textContent = '';
+      closeDrawer();
+    }
+    $('logoutBtn').addEventListener('click', logout);
+
+    function renderMessages() {
+      const items = readMessages();
+      $('messageCount').textContent = `${items.length} NOTES`;
+      const box = $('messages');
+      box.replaceChildren();
+      if (!items.length) {
+        const empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = 'هنوز یادداشتی ثبت نشده است.';
+        box.appendChild(empty);
+        return;
+      }
+      items.forEach((item, index) => {
+        const article = document.createElement('article');
+        article.className = 'message';
+        const top = document.createElement('div');
+        top.className = 'message-top';
+        const number = document.createElement('span');
+        number.textContent = `NOTE · ${String(index + 1).padStart(2, '0')}`;
+        const date = document.createElement('time');
+        const parsed = new Date(item.date);
+        date.textContent = Number.isNaN(parsed.getTime()) ? '' : parsed.toLocaleString('fa-IR');
+        top.append(number, date);
+        const body = document.createElement('p');
+        body.textContent = item.text || '';
+        article.append(top, body);
+        box.appendChild(article);
+      });
+    }
+
+    $('exportBtn').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(readMessages(), null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'hashiye-neves-notes.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+    $('clearBtn').addEventListener('click', () => {
+      if (confirm('همه‌ی یادداشت‌های ذخیره‌شده در این مرورگر پاک شوند؟')) {
+        saveMessages([]);
+        renderMessages();
+      }
+    });
+
+    // Swipe from the right edge toward the left to reveal the private drawer.
+    let touchStartX = 0;
+    let touchStartY = 0;
+    document.addEventListener('touchstart', (event) => {
+      if (!event.touches || event.touches.length !== 1) return;
+      touchStartX = event.touches[0].clientX;
+      touchStartY = event.touches[0].clientY;
+    }, { passive: true });
+    document.addEventListener('touchend', (event) => {
+      if (!event.changedTouches || event.changedTouches.length !== 1) return;
+      const dx = event.changedTouches[0].clientX - touchStartX;
+      const dy = event.changedTouches[0].clientY - touchStartY;
+      const fromRightEdge = touchStartX > window.innerWidth - 35;
+      if (fromRightEdge && dx < -65 && Math.abs(dx) > Math.abs(dy) * 1.3) openDrawer();
+      if (drawer.classList.contains('open') && dx > 85 && Math.abs(dx) > Math.abs(dy) * 1.2) closeDrawer();
+    }, { passive: true });
+    document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeDrawer(); });
+  </script>
+</body>
+</html>
